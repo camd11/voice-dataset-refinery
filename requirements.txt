@@ -1,0 +1,7 @@
+audio-separator[cpu]
+pydub
+torch
+torchaudio
+onnxruntime
+numpy
+silero-vad

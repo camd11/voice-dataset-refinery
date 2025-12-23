@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Audio/Video temporary files
+temp_input.wav
+temp_separation/
+*.tmp
+
+# Dataset outputs (don't push large audio files)
+output_dataset/
+test_output/
+video_test_output/
+compiled_5min_sample.wav
+
+# Models (too large for git)
+*.ckpt
+*.onnx
+*.pth
+
+# OS files
+.DS_Store
